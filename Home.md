@@ -45,3 +45,8 @@ job = command(
 
 # connect to workspace and submit job
 returned_job = ml_client.create_or_update(job)
+
+
+
+View the exercise repo at https://microsoftlearning.github.io/mslearn-azure-ml/.
+
