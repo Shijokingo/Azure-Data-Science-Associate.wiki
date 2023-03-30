@@ -1,6 +1,7 @@
 Welcome to the Azure-Data-Science-Associate wiki!
 
 Explore the Python SDK
+
 https://learn.microsoft.com/en-us/training/modules/explore-developer-tools-for-workspace-interaction/3-explore-python-sdk
 
 Install the Python SDK
