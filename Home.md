@@ -34,6 +34,7 @@ For example, you'll connect to the workspace when you create a new job to train 
 from azure.ai.ml import command
 
 # configure job
+
 job = command(
     code="./src",
     command="python train.py",
